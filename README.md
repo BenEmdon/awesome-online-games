@@ -16,6 +16,9 @@ A repo listing some awesome online games to play with friends/colleagues while w
 |[**Spyfall**](https://www.spyfall.app)| 4-10 | Free | All players, except one, get cards with the same location: a casino, a traveling circus, a pirate ship or even a space station. One of the players gets the “Spy” card instead of a location. Then, players start asking each other free questions, trying to guess — who is the spy, by listening to answers. |
 
 ## Online game sites
+## Companion Sites (Fan-Maintained)
+
+- [Meccha Chameleon Atlas](https://mecchachameleon.art/) — Fan-maintained hide-spots reference, paint-match notes, and seeker counter-tips for the paint-based hide-and-seek game Meccha Chameleon.
 * BGA - [Board Game Arena](https://boardgamearena.com)
 * [Tabletopia](https://tabletopia.com)
 
